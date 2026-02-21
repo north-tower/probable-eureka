@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SwiftHaul Logistics — Reliable freight, warehousing, and supply chain solutions. On-time delivery across the globe.">
+  <title>SwiftHaul — Logistics That Move With You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ======== NAVIGATION ======== -->
+  <header class="navbar" id="navbar">
+    <nav class="navbar__inner container" aria-label="Primary navigation">
+      <a href="#" class="navbar__logo" aria-label="SwiftHaul home">
+        <!-- Truck / route icon -->
+        <svg class="logo-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="15" height="13" rx="2"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+        SwiftHaul
+      </a>
+
+      <button class="navbar__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <ul class="navbar__menu" id="navMenu" role="list">
+        <li><a href="#hero" class="navbar__link">Home</a></li>
+        <li><a href="#features" class="navbar__link">Services</a></li>
+        <li><a href="#about" class="navbar__link">About</a></li>
+        <li><a href="#contact" class="navbar__link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ======== HERO SECTION ======== -->
+    <section class="hero" id="hero">
+      <div class="hero__content container fade-in">
+        <h1 class="hero__headline">We Move What <span class="text-underline">Matters</span><span class="blink-cursor" aria-hidden="true">|</span></h1>
+        <p class="hero__subheadline">End-to-end freight and supply chain solutions built on reliability, transparency, and care — so your goods arrive exactly when and where they should.</p>
+        <div class="hero__cta-wrap">
+          <!-- Hand-drawn arrow pointing to CTA -->
+          <svg class="hero__arrow" width="48" height="40" viewBox="0 0 48 40" fill="none" aria-hidden="true">
+            <path d="M4 28C10 18 22 10 38 12" stroke="var(--color-primary)" stroke-width="2" stroke-linecap="round" fill="none" stroke-dasharray="4 4"/>
+            <path d="M32 6L39 12L30 16" stroke="var(--color-primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          </svg>
+          <a href="#contact" class="btn btn--primary hero__cta">Request a Quote</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wavy section divider -->
+    <div class="wave-divider" aria-hidden="true">
+      <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M0,40 C120,70 240,10 360,40 C480,70 600,10 720,40 C840,70 960,10 1080,40 C1200,70 1320,10 1440,40 L1440,80 L0,80 Z" fill="var(--color-bg)"/>
+      </svg>
+    </div>
+
+    <!-- ======== FEATURES / SERVICES SECTION ======== -->
+    <section class="features" id="features">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Our Services</h2>
+          <p class="section-subtitle">From the first mile to the last — we handle every step of the journey with precision.</p>
+        </div>
+
+        <div class="features__grid">
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <!-- Globe / international shipping SVG -->
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+            </div>
+            <h3 class="card__title">Global Freight</h3>
+            <p class="card__description">Air, ocean, and road freight across 50+ countries. We find the fastest, most cost-effective route for every shipment.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <!-- Package / warehouse SVG -->
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+            </div>
+            <h3 class="card__title">Warehousing</h3>
+            <p class="card__description">Secure, climate-controlled storage with real-time inventory management. Your goods are safe until they're ready to move.</p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__icon" aria-hidden="true">
+              <!-- Map pin / tracking SVG -->
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="3 11 22 2 13 21 11 13 3 11"></polygon></svg>
+            </div>
+            <h3 class="card__title">Live Tracking</h3>
+            <p class="card__description">Know where your shipment is at every moment. Real-time GPS tracking and instant status updates, from pickup to delivery.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== ABOUT SECTION ======== -->
+    <section class="about" id="about">
+      <div class="container about__grid">
+        <div class="about__text reveal">
+          <h2 class="section-title">Who We Are</h2>
+          <blockquote class="about__pullquote">"Your cargo is more than a package — it's a promise to someone waiting."</blockquote>
+          <p>SwiftHaul was founded in 2018 with a simple idea: logistics should feel human. Behind every shipment is a business counting on reliability, a family expecting a delivery, or a community depending on supplies.</p>
+          <p>With a network spanning three continents, a fleet of 200+ vehicles, and a team that genuinely cares, we've built a reputation for doing what we say — on time, every time.</p>
+          <a href="#contact" class="btn btn--outline">Our Story</a>
+        </div>
+        <div class="about__image reveal">
+          <img
+            src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80"
+            alt="Aerial view of a busy shipping port with colourful cargo containers and cranes"
+            loading="lazy"
+            width="800"
+            height="533"
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== CONTACT SECTION ======== -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">Need a shipping quote or have questions about our services? Drop us a line.</p>
+        </div>
+
+        <form class="contact__form reveal" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required autocomplete="name">
+            <span class="form-error" id="nameError" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@company.com" required autocomplete="email">
+            <span class="form-error" id="emailError" aria-live="polite"></span>
+          </div>
+
+          <div class="form-group form-group--full">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell us about your shipment needs…" required></textarea>
+            <span class="form-error" id="messageError" aria-live="polite"></span>
+          </div>
+
+          <button type="submit" class="btn btn--primary form-group--full">Send Message</button>
+
+          <div class="form-success" id="formSuccess" role="status" aria-live="polite">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+            <span>Thank you! We'll get back to you within 24 hours.</span>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======== FOOTER ======== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#" class="navbar__logo" aria-label="SwiftHaul home">
+          <svg class="logo-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="1" y="3" width="15" height="13" rx="2"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+          SwiftHaul
+        </a>
+        <p class="footer__tagline">Moving what matters, on time — every time.</p>
+      </div>
+
+      <div class="footer__links">
+        <h4>Quick Links</h4>
+        <ul role="list">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#features">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__social">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#" aria-label="Twitter" class="social-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook" class="social-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn" class="social-link">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom container">
+      <p>&copy; 2026 SwiftHaul Logistics. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
